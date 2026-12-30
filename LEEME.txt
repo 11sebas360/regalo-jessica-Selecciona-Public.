@@ -1,0 +1,21 @@
+REGALO DIGITAL PARA JESSICA — CON DOS COLLAGES
+
+Archivos que debes subir juntos al repositorio de GitHub:
+- index.html
+- recuerdos-1.jpg
+- recuerdos-2.jpg
+
+Publicación gratuita:
+1. Entra a https://github.com/ e inicia sesión.
+2. Crea un repositorio público, por ejemplo: regalo-jessica.
+3. Sube los tres archivos a la raíz del repositorio.
+4. Abre Settings > Pages.
+5. En Build and deployment, elige Deploy from a branch.
+6. Selecciona main y /(root), y guarda.
+7. Comparte la URL que GitHub Pages genere.
+
+El regalo se muestra a partir del 1 de enero de 2027 a las 00:00, hora de Colombia.
+El temporizador usa el reloj del dispositivo del visitante; no es un bloqueo de
+seguridad contra alguien que inspeccione el código.
+
+Incluye también los tres videos: video-1.mp4, video-2.mp4 y video-3.mp4. Súbelos junto con index.html y las dos fotos a la raíz del repositorio de GitHub Pages.
